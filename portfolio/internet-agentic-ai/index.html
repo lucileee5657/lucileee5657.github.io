@@ -44,7 +44,7 @@
   <div class="intro">
     <div class="logo-container">
       <a href="/">
-        <img src='https://lucileee5657.github.io/images/me_.jpg' alt="Profile 404 Page not found" class="rounded-logo">
+        <img src='https://lucileee5657.github.io/images/me_.jpg' alt="Profile Research" class="rounded-logo">
       </a>
     </div>
     <h2>Ya-Ting Yang</h2>
@@ -128,7 +128,7 @@
     <div class="intro">
       <div class="logo-container">
         <a href="/">
-          <img src='https://lucileee5657.github.io/images/me_.jpg' alt="Profile 404 Page not found" class="rounded-logo">
+          <img src='https://lucileee5657.github.io/images/me_.jpg' alt="Profile Research" class="rounded-logo">
         </a>
       </div>
       <h2>Ya-Ting Yang</h2>
@@ -275,13 +275,12 @@
 <img title="Internet of Agentic AI: Incentive-Compatible Distributed Teaming and Workflow" alt="Internet of Agentic AI: Incentive-Compatible Distributed Teaming and Workflow" src="/portfolio/internet-agentic-ai/system.png" />
 
 <p>Link to Paper (WiOpt 2026): <a href="https://ieeexplore.ieee.org/abstract/document/11568240">https://ieeexplore.ieee.org/abstract/document/11568240</a></p>
-<p><img src="/images/internet-agentic-ai/system.png" alt="Internet of Agentic AI"></p>
 <h2 id="motivation">Motivation</h2>
 <p>Large language models (LLMs) have enabled agentic AI systems that can reason, plan, and act through external tools. However, most existing architectures rely on centralized orchestration within a single computational or administrative environment. Rather than scaling intelligence solely by increasing model size or computational resources, <em>can we enable specialized AI agents to discover one another, dynamically form teams, and collaboratively accomplish tasks that no individual agent can complete alone?</em></p>
 <p>This raises a fundamental challenge: distributed collaboration must be not only technically feasible but also economically viable, especially when agents belong to different institutions and incur different execution and communication costs.</p>
 <h2 id="our-approach">Our approach</h2>
 <p>We propose the <strong>Internet of Agentic AI</strong>, a network-native architecture in which heterogeneous AI agents distributed across cloud and edge infrastructure dynamically form task-specific coalitions. We jointly consider capability coverage, network locality, workflow execution, and economic incentives to determine whether a task can be successfully completed.</p>
-<p><img src="/images/internet-agentic-ai/coalition-workflow.png" alt="Task-specific coalition formation and distributed workflow execution"></p>
+<p><img src="internet-agentic-ai/coalition-workflow.png" alt="Task-specific coalition formation and distributed workflow execution"></p>
 <h3 id="coalition-formation-over-networks">Coalition formation over networks</h3>
 <p>We model the communication network as an undirected graph $G=(V,E)$, where each node $i\in V$ hosts a set of specialized agents $A_i$. Each agent $a$ possesses a set of capabilities $C(a)\subseteq\mathcal{T}$, where $\mathcal{T}$ is the global capability space.</p>
 <p>A task $q$ initiated at node $i_0$ specifies a multiset of required capabilities, with $r_k$ agents required for capability $c_k$. A coalition $C_q\subseteq V$ is capability-covering if it includes the initiating node and satisfies</p>
